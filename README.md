@@ -1,6 +1,3 @@
-
-# Dr. Jessica Krause
-
 Mechanical Engineering | Computer Science | Artificial Intelligence
 
 I work at the intersection of engineering, computer science, scientific research, and technical education.
