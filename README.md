@@ -1,5 +1,3 @@
-Mechanical Engineering | Computer Science | Artificial Intelligence
-
 I work at the intersection of engineering, computer science, scientific research, and technical education.
 
 My academic background includes a Master's degree in Mechanical Engineering and a doctorate in Physics, with research focused on optical metrology, computational modeling, and machine learning.
