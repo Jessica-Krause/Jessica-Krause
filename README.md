@@ -33,10 +33,7 @@ I currently teach at the Balthasar-Neumann-Technikum (BNT) in Trier, Germany, co
 
 ## Research Projects
 
-My existing scientific software, datasets, and associated
-publications are available through my research organization:
-
-**[Jessica Krause – Research](https://github.com/JessicaPlassmann)**
+My existing scientific software, datasets, and associated publications are available through **[Jessica Krause – Research](https://github.com/JessicaPlassmann)**
 
 | Project | Focus |
 | --- | --- |
