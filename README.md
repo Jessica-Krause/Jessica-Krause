@@ -31,9 +31,13 @@ I currently teach at the Balthasar-Neumann-Technikum (BNT) in Trier, Germany, co
 - Science communication
 - Open science and reproducible research
 
-## Research Projects
+## Previous Research Projects
 
-My existing scientific software, datasets, and associated publications are available through **[Jessica Krause – Research](https://github.com/JessicaPlassmann)**
+Research software, datasets, and publications associated with my doctoral research are available through my research archive: **[Jessica Krause – Research Archive](https://github.com/JessicaPlassmann)**
+
+The archive preserves the original repository URLs to ensure scientific continuity and reproducibility.
+
+New personal projects and research activities will be published through my current GitHub account or the respective collaborating institutions, where appropriate.
 
 | Project | Focus |
 | --- | --- |
