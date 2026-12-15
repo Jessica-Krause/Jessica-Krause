@@ -51,6 +51,18 @@ New personal projects and research activities will be published through my curre
 - Master of Engineering in Mechanical Engineering,
   Trier University of Applied Sciences
 
+
+## Science Communication & Media
+
+Selected interviews, research insights and contributions to science
+communication, covering engineering, optical metrology, research
+and education.
+
+| Contribution | Format | Language |
+|---|---|---|
+| [Deep Dive – Research Insights](https://www.youtube.com/watch?v=FIkj85o8HUk) | Research video | English |
+
+
 ## Scientific Profiles
 
 - [ORCID](https://orcid.org/0009-0001-2257-457X)
@@ -60,19 +72,3 @@ New personal projects and research activities will be published through my curre
 ---
 
 Previously published under the name Jessica Plassmann.
-
-
-<!--
-**Jessica-Krause/Jessica-Krause** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
